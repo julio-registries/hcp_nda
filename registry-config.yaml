@@ -1,7 +1,7 @@
 # The title and description of the registry, shown in its site
 registry:
-  title: Feature registry
-  description: Features computed with junifer
+  title: HCP (NDA)
+  description: Features computed with junifer on the Human Connectome Project datasets distributed by the NIMH Data Archive (NDA), restricted to the researchers on its Data Use Certification
 
 # The families of the values of the parameters of the markers (e.g., of the
 # parcellations), to filter the features by family and by variant (e.g., the
@@ -71,6 +71,36 @@ mappings:
       tags:
         - HCP1200
       description: HCP1200 3T/7T MR scans from young healthy adults twins and non-twin siblings (ages 22-35)
+
+    - class: DataladHCPAfMRIPrep
+      display_name: HCP-A (fMRIPrep 25.1.4)
+      tags:
+        - HCP-A
+        - fMRIPrep
+      description: fMRIPrep 25.1.4 derivatives of the Human Connectome Project
+        Aging (HCP-A, Lifespan) 3T resting-state scans, distributed by the NIMH
+        Data Archive (NDA). Each run (REST1 and REST2, with AP and PA phase
+        encodings) is a separate element.
+
+    - class: DataladHCPDfMRIPrep
+      display_name: HCP-D (fMRIPrep 25.1.4)
+      tags:
+        - HCP-D
+        - fMRIPrep
+      description: fMRIPrep 25.1.4 derivatives of the Human Connectome Project
+        Development (HCP-D, Lifespan) 3T resting-state scans, distributed by
+        the NIMH Data Archive (NDA). Each resting-state run (with its
+        phase encoding) is a separate element.
+
+    - class: DataladHCPEPfMRIPrep
+      display_name: HCP-EP (fMRIPrep 25.1.4)
+      tags:
+        - HCP-EP
+        - fMRIPrep
+      description: fMRIPrep 25.1.4 derivatives of the Human Connectome Project
+        for Early Psychosis (HCP-EP) 3T resting-state scans, distributed by the
+        NIMH Data Archive (NDA). Each run (REST1 and REST2, with AP and PA
+        phase encodings) is a separate element.
 
     - class: DataladAOMICID1000
       display_name: AOMIC ID1000
